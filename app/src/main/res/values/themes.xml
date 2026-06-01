@@ -1,0 +1,16 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base application theme -->
+    <style name="Theme.MessManager" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:statusBarColor">#020B2D</item>
+        <item name="android:navigationBarColor">#111827</item>
+        <item name="android:windowBackground">#020B2D</item>
+    </style>
+
+    <!-- Round Profile Image -->
+    <style name="CircleImage">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+</resources>

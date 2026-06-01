@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "454920095756",
+    "firebase_url": "https://mymessmanager-8e377-default-rtdb.firebaseio.com",
+    "project_id": "mymessmanager-8e377",
+    "storage_bucket": "mymessmanager-8e377.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:454920095756:android:688d906401af3abbeb4629",
+        "android_client_info": {
+          "package_name": "com.example.messmanager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDppt9aRyg4wbFoOkHHYtB3IdJ4-S69K4s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
